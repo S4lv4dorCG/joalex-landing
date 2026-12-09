@@ -13,7 +13,10 @@
   <meta http-equiv="X-Frame-Options" content="DENY">
   <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" sizes="512x512" href="favicon.png?v=20261022" />
+  <link rel="shortcut icon" type="image/png" href="favicon.png?v=20261022" />
+  <link rel="apple-touch-icon" sizes="512x512" href="favicon.png?v=20261022" />
+<link rel="stylesheet" href="style.css?v=20261208i" />
 </head>
 
 <body>
@@ -23,9 +26,7 @@
     <div class="header-inner container">
       <div class="logo">
         <a href="index.html" class="header-logo-link">
-          <img src="Logo.jpg" alt="JOALEX Asesor&iacute;a Integral"
-            style="height:56px;width:auto;object-fit:contain;display:block;filter:sepia(1) hue-rotate(-15deg) saturate(1.2) brightness(0.85) drop-shadow(0 0 4px rgba(188,139,93,0.5));"
-            loading="lazy">
+          <img src="assets/img/logo-joalex.png?v=20261208b" alt="JOALEX Asesor&iacute;a Automotriz" loading="eager">
         </a>
       </div>
       <nav class="main-nav" id="mainNav" aria-label="Navegaci&oacute;n principal">
@@ -42,7 +43,7 @@
             </svg>
           </button>
           <div class="nav-dropdown-menu" id="menuInventario" role="menu">
-            <a href="index.html#nuevo" class="nav-dropdown-item" role="menuitem"><span class="nav-drop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px"><polyline points="9 18 15 12 9 6"/></svg></span>Nuevo</a>
+            <a href="compra.html" class="nav-dropdown-item" role="menuitem"><span class="nav-drop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px"><polyline points="9 18 15 12 9 6"/></svg></span>Nuevo</a>
             <a href="seminuevo.html" class="nav-dropdown-item" role="menuitem"><span class="nav-drop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px"><polyline points="9 18 15 12 9 6"/></svg></span>Seminuevo</a>
             <a href="deja-tu-auto.html" class="nav-dropdown-item" role="menuitem"><span class="nav-drop-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:12px;height:12px"><polyline points="9 18 15 12 9 6"/></svg></span>Deja tu auto</a>
           </div>
@@ -82,7 +83,7 @@
           Elige tu auto <span class="mobile-acc-arrow">></span>
         </button>
         <div class="mobile-accordion-body">
-          <a href="index.html#nuevo">Nuevo</a>
+          <a href="compra.html">Nuevo</a>
           <a href="seminuevo.html">Seminuevo</a>
           <a href="deja-tu-auto.html">Deja tu auto</a>
         </div>
@@ -103,134 +104,124 @@
     </nav>
   </header>
 
-  <!-- HERO -->
-  <section class="page-hero" style="padding:80px 0 60px;">
-    <div class="container page-hero-inner" style="text-align:center;">
-      <span class="section-eyebrow" style="letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); font-weight:800; display:block; margin-bottom:16px;">Intercambio o Enganche</span>
-      <h1 style="font-size:clamp(2rem,5vw,3.2rem); font-weight:800; margin-bottom:20px;">Deja tu auto y cambia al que mereces</h1>
-      <p class="page-hero-lead" style="max-width:640px; margin:0 auto;">Tu veh&iacute;culo actual puede ser el punto de partida para tu pr&oacute;ximo auto. Te explicamos c&oacute;mo funciona el proceso de intercambio de forma transparente, sin letras chicas.</p>
-    </div>
-  </section>
-
-  <!-- PROCESO -->
-  <section class="mvv-page-section">
+  <!-- ===================== VENTA / COMERCIALIZAR TU AUTO ===================== -->
+  <section class="jx-venta-page">
     <div class="container">
-
-      <div class="section-header reveal" style="margin-bottom:56px; text-align:center;">
-        <h2 class="section-title" style="font-size:clamp(2rem, 4vw, 2.8rem); font-family:'Montserrat', sans-serif; font-style: normal;">&iquest;C&oacute;mo funciona?</h2>
+      <div class="jx-venta-head">
+        <span class="jx-venta-eyebrow">Venta / Comercializar tu auto</span>
+        <h1 class="jx-venta-title">Tu auto actual puede acercarte al siguiente</h1>
+        <p class="jx-venta-lead">
+          Te ayudamos a vender tu auto para facilitarte la compra del nuevo. Desde dejarlo a cuenta en la
+          agencia hasta la consignaci&oacute;n de tu auto, que comercializaremos a trav&eacute;s de nuestra red de contactos.
+        </p>
       </div>
 
-      <!-- Pasos (3 steps layout matching reference) -->
-      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:30px; margin-bottom:80px; text-align:center; position:relative;" class="process-steps">
-        <!-- Optional connecting line via CSS for desktop can be added -->
-
-        <!-- Paso 1 -->
-        <div class="reveal step-box" style="flex:1; min-width:250px; position:relative; z-index:2;">
-          <div style="width:48px; height:48px; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; margin:0 auto 16px; box-shadow:0 0 0 6px rgba(188,139,93,0.2);">
-            <span style="font-weight:900; font-size:1.2rem; color:#041026;">1</span>
+      <!-- 2 Opciones Principales -->
+      <div class="jx-venta-steps">
+        <div class="jx-venta-step-card">
+          <div class="jx-venta-step-icon">
+            <img src="assets/img/iconos/venta-a-cuenta.png" alt="A cuenta en la agencia" loading="eager" />
           </div>
-          <h3 style="font-size:1.15rem; font-weight:700; color:#0F2D5E; margin-bottom:12px;">Solicita tu cotizaci&oacute;n</h3>
-          <p style="font-size:0.95rem; color:#4B5563; line-height:1.6; max-width:280px; margin:0 auto;">Completa el formulario en menos de 2 minutos.</p>
+          <div class="jx-venta-step-num">1.</div>
+          <h2>A cuenta en la agencia</h2>
+          <p>Deja tu auto actual como parte del pago de tu pr&oacute;ximo veh&iacute;culo.</p>
         </div>
 
-        <!-- Paso 2 -->
-        <div class="reveal step-box" style="flex:1; min-width:250px; position:relative; z-index:2; --reveal-delay:0.1s;">
-          <div style="width:48px; height:48px; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; margin:0 auto 16px; box-shadow:0 0 0 6px rgba(188,139,93,0.2);">
-            <span style="font-weight:900; font-size:1.2rem; color:#041026;">2</span>
-          </div>
-          <h3 style="font-size:1.15rem; font-weight:700; color:#0F2D5E; margin-bottom:12px;">Recibe asesor&iacute;a personalizada</h3>
-          <p style="font-size:0.95rem; color:#4B5563; line-height:1.6; max-width:280px; margin:0 auto;">Un experto te contacta con las mejores opciones.</p>
-        </div>
+        <div class="jx-venta-arrow" aria-hidden="true">&rarr;</div>
 
-        <!-- Paso 3 -->
-        <div class="reveal step-box" style="flex:1; min-width:250px; position:relative; z-index:2; --reveal-delay:0.2s;">
-          <div style="width:48px; height:48px; border-radius:50%; background:var(--gold); display:flex; align-items:center; justify-content:center; margin:0 auto 16px; box-shadow:0 0 0 6px rgba(188,139,93,0.2);">
-            <span style="font-weight:900; font-size:1.2rem; color:#041026;">3</span>
+        <div class="jx-venta-step-card">
+          <div class="jx-venta-step-icon">
+            <img src="assets/img/iconos/venta-consignacion.png" alt="Consignaci&oacute;n" loading="eager" />
           </div>
-          <h3 style="font-size:1.15rem; font-weight:700; color:#0F2D5E; margin-bottom:12px;">Elige y estrena tu auto</h3>
-          <p style="font-size:0.95rem; color:#4B5563; line-height:1.6; max-width:280px; margin:0 auto;">Nosotros te acompa&ntilde;amos hasta cerrar la operaci&oacute;n.</p>
+          <div class="jx-venta-step-num">2.</div>
+          <h2>Consignaci&oacute;n</h2>
+          <p>Comercializamos tu auto a trav&eacute;s de nuestra red de contactos, mientras t&uacute; te enfocas en elegir el siguiente.</p>
         </div>
       </div>
 
-      <!-- Layout a dos columnas: Consideraciones + Formulario -->
-      <div style="display:flex; flex-wrap:wrap; gap:40px; align-items:flex-start; margin-bottom:64px;">
-        
-        <!-- Lo que debes considerar (Left side) -->
-        <div style="flex:1; min-width:320px; background:#FFFFFF; border:1px solid rgba(15,45,94,0.12); border-radius:20px; padding:48px 40px;" class="reveal">
-          <h3 style="font-size:1.25rem; font-weight:800; color:#0F2D5E; margin-bottom:24px;">Lo que debes considerar</h3>
-        <div style="display:flex; flex-direction:column; gap:24px;">
+      <p class="jx-venta-connector">Tu auto actual &rarr; Tu pr&oacute;ximo auto</p>
 
-          <!-- 1. Valor de mercado → balanza/precio -->
-          <div style="display:flex; gap:14px; align-items:flex-start;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1E5FA8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:block; width:22px; height:22px; flex-shrink:0; margin-top:2px;">
-              <path d="M12 3v18M3 9l9-6 9 6M5 20h14"/>
-              <path d="M5 9l-2 5a5 5 0 0 0 10 0L11 9"/>
-              <path d="M13 9l-2 5a5 5 0 0 0 10 0L19 9"/>
-            </svg>
-            <p style="font-size:0.9rem; color:#374151; line-height:1.7; margin:0;"><strong style="color:#0F2D5E;">Valor de mercado vs. valor sentimental:</strong> El valor que se ofrece es el comercial real, no el que crees que vale tu auto.</p>
+      <!-- Lo que debes considerar -->
+      <div class="jx-consider-card">
+        <h2>Lo que debes considerar</h2>
+        <div class="jx-consider-grid">
+          <div class="jx-consider-item">
+            <div class="jx-consider-icon">
+              <img src="assets/img/iconos/venta-valor-sentimental.png" alt="Valor emocional y valor comercial" loading="lazy" />
+            </div>
+            <div>
+              <h3>Valor emocional y valor comercial:</h3>
+              <p>Sabemos que tu auto puede tener un valor especial para ti, pero su precio de venta depende de las condiciones actuales del veh&iacute;culo y del mercado.</p>
+            </div>
           </div>
 
-          <!-- 2. Adeudos o gravámenes → tarjeta de crédito -->
-          <div style="display:flex; gap:14px; align-items:flex-start;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1E5FA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block; width:22px; height:22px; flex-shrink:0; margin-top:2px;">
-              <rect x="2" y="5" width="20" height="14" rx="2"/>
-              <path d="M2 10h20"/>
-              <path d="M6 15h2M10 15h4"/>
-            </svg>
-            <p style="font-size:0.9rem; color:#374151; line-height:1.7; margin:0;"><strong style="color:#0F2D5E;">Adeudos o grav&aacute;menes:</strong> Si el auto tiene cr&eacute;dito activo, el saldo debe liquidarse antes o como parte de la operaci&oacute;n.</p>
+          <div class="jx-consider-item">
+            <div class="jx-consider-icon">
+              <img src="assets/img/iconos/venta-adeudos.png" alt="Adeudos o grav&aacute;menes" loading="lazy" />
+            </div>
+            <div>
+              <h3>Adeudos o grav&aacute;menes:</h3>
+              <p>Si el auto tiene cr&eacute;dito activo, el saldo debe liquidarse antes o como parte de la operaci&oacute;n.</p>
+            </div>
           </div>
 
-          <!-- 3. Condición del vehículo → auto/llave -->
-          <div style="display:flex; gap:14px; align-items:flex-start;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1E5FA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block; width:22px; height:22px; flex-shrink:0; margin-top:2px;">
-              <path d="M5 17H3a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h13l4 4v4a2 2 0 0 1-2 2h-2"/>
-              <circle cx="7.5" cy="17.5" r="2.5"/>
-              <circle cx="17.5" cy="17.5" r="2.5"/>
-            </svg>
-            <p style="font-size:0.9rem; color:#374151; line-height:1.7; margin:0;"><strong style="color:#0F2D5E;">Condici&oacute;n del veh&iacute;culo:</strong> Golpes, accesorios, historial de servicio y kilometraje impactan directamente el valor que se ofrece.</p>
+          <div class="jx-consider-item">
+            <div class="jx-consider-icon">
+              <img src="assets/img/iconos/venta-condicion.png" alt="Condici&oacute;n del veh&iacute;culo" loading="lazy" />
+            </div>
+            <div>
+              <h3>Condici&oacute;n del veh&iacute;culo:</h3>
+              <p>Golpes, accesorios, historial de servicio y kilometraje impactan directamente el valor que se ofrece.</p>
+            </div>
           </div>
 
-          <!-- 4. Documentación completa → documento con check -->
-          <div style="display:flex; gap:14px; align-items:flex-start;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#1E5FA8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block; width:22px; height:22px; flex-shrink:0; margin-top:2px;">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <polyline points="9 13 11 15 15 11"/>
-            </svg>
-            <p style="font-size:0.9rem; color:#374151; line-height:1.7; margin:0;"><strong style="color:#0F2D5E;">Documentaci&oacute;n completa:</strong> Tarjeta de circulaci&oacute;n, factura original y tenencias pagadas son indispensables para agilizar el traspaso.</p>
+          <div class="jx-consider-item">
+            <div class="jx-consider-icon">
+              <img src="assets/img/iconos/venta-documentacion.png" alt="Documentaci&oacute;n completa" loading="lazy" />
+            </div>
+            <div>
+              <h3>Documentaci&oacute;n completa:</h3>
+              <p>Tarjeta de circulaci&oacute;n, factura original y tenencias pagadas son indispensables para agilizar el traspaso.</p>
+            </div>
           </div>
+        </div>
 
+        <div class="jx-consider-cta">
+          <a href="#evaluarAuto" class="jx-btn-gold">Quiero vender mi auto</a>
         </div>
       </div>
 
-      <!-- MULTI-STEP FORM (Right side) -->
-      <div class="valuation-form-container reveal" style="flex:1; min-width:320px; background:white; border-radius:12px; padding:40px; box-shadow:0 20px 40px rgba(0,0,0,0.25); color:#333;">
+      <!-- Formulario de evaluación de 3 pasos -->
+      <div id="evaluarAuto" style="max-width: 680px; margin: 0 auto;">
+
+      <!-- MULTI-STEP FORM -->
+      <div class="valuation-form-container jx-eval-card reveal" style="width:100%;">
         
         <!-- Controles ocultos para recolectar data -->
         <form id="multiStepForm" onsubmit="submitForm(event)">
           
           <!-- STEP 1 -->
           <div id="step-1" class="form-step">
-            <h3 style="font-size:1.4rem; font-weight:800; color:#111; margin-bottom:10px;">Paso 1 de 3</h3>
-            <p style="color:#666; font-size:0.95rem; margin-bottom:24px;">Datos b&aacute;sicos de tu auto actual</p>
+            <h3 style="font-size:1.35rem; font-weight:800; margin-bottom:8px;">Paso 1 de 3</h3>
+            <p style="color:#334155; font-size:0.95rem; margin-bottom:24px;">Datos b&aacute;sicos de tu auto actual</p>
             
             <div style="margin-bottom:16px;">
-              <input type="text" id="autoMarca" placeholder="Marca (ej. Nissan, VW...)" style="width:100%; padding:14px; border:1px solid #ccc; border-radius:6px; font-size:1rem;" required>
+              <input type="text" id="autoMarca" placeholder="Marca (ej. Nissan, VW...)" style="width:100%; padding:14px; font-size:0.98rem;" required>
             </div>
             <div style="margin-bottom:16px;">
-              <input type="text" id="autoModelo" placeholder="Modelo (ej. Sentra, Jetta...)" style="width:100%; padding:14px; border:1px solid #ccc; border-radius:6px; font-size:1rem;" required>
+              <input type="text" id="autoModelo" placeholder="Modelo (ej. Sentra, Jetta...)" style="width:100%; padding:14px; font-size:0.98rem;" required>
             </div>
             <div style="margin-bottom:24px;">
-              <input type="number" id="autoAno" placeholder="A&ntilde;o (ej. 2018)" min="1990" max="2026" style="width:100%; padding:14px; border:1px solid #ccc; border-radius:6px; font-size:1rem;" required>
+              <input type="number" id="autoAno" placeholder="A&ntilde;o (ej. 2018)" min="1990" max="2026" style="width:100%; padding:14px; font-size:0.98rem;" required>
             </div>
             
-            <button type="button" onclick="nextStep(1, 2)" style="width:100%; padding:16px; background:#061226; color:white; border:none; border-radius:6px; font-size:1rem; font-weight:700; cursor:pointer;" onmouseover="this.style.background='#D4A373'" onmouseout="this.style.background='#061226'">Siguiente Paso</button>
+            <button type="button" onclick="nextStep(1, 2)" class="jx-btn-gold" style="width:100%; justify-content:center;">Siguiente Paso <span aria-hidden="true">&rarr;</span></button>
           </div>
 
           <!-- STEP 2 -->
           <div id="step-2" class="form-step" style="display:none;">
-            <h3 style="font-size:1.4rem; font-weight:800; color:#111; margin-bottom:10px;">Paso 2 de 3</h3>
-            <p style="color:#666; font-size:0.95rem; margin-bottom:24px;">Cu&eacute;ntanos m&aacute;s de tu auto</p>
+            <h3 style="font-size:1.35rem; font-weight:800; margin-bottom:8px;">Paso 2 de 3</h3>
+            <p style="color:#334155; font-size:0.95rem; margin-bottom:24px;">Cu&eacute;ntanos m&aacute;s de tu auto</p>
             
             <div style="margin-bottom:16px;">
               <select id="autoVersion" style="width:100%; padding:14px; border:1px solid #ccc; border-radius:6px; font-size:1rem; background:white; color:#333;" required>
@@ -247,7 +238,7 @@
             <div style="margin-bottom:16px;">
               <!-- Input type file real para fotos -->
               <label style="display:block; font-size:0.9rem; font-weight:600; margin-bottom:8px; color:#333;">Compartir Fotos</label>
-              <input type="file" id="autoFotos" multiple accept="image/*" style="width:100%; padding:12px; border:1px dashed #D4A373; border-radius:6px; background:#fffbf7; cursor:pointer;" required>
+              <input type="file" id="autoFotos" multiple accept="image/*" style="width:100%; padding:12px; border:1px dashed #D5B485; border-radius:6px; background:#fffbf7; cursor:pointer;" required>
             </div>
             
             <div style="background:#f1f5f9; padding:12px; border-radius:6px; display:flex; gap:10px; align-items:center; margin-bottom:24px;">
@@ -256,22 +247,22 @@
             </div>
 
             <div style="display:flex; gap:10px;">
-              <button type="button" onclick="nextStep(2, 1)" style="padding:16px; background:#ddd; color:#333; border:none; border-radius:6px; font-weight:600; cursor:pointer;">Atr&aacute;s</button>
-              <button type="button" onclick="nextStep(2, 3)" style="flex:1; padding:16px; background:#061226; color:white; border:none; border-radius:6px; font-size:1rem; font-weight:700; cursor:pointer;" onmouseover="this.style.background='#D4A373'" onmouseout="this.style.background='#061226'">Siguiente Paso</button>
+              <button type="button" onclick="nextStep(2, 1)" style="padding:14px 22px; background:#EEF1F5; color:#071324; border:1px solid #D6DEE8; border-radius:999px; font-family:'Montserrat',sans-serif; font-weight:700; cursor:pointer;">Atr&aacute;s</button>
+              <button type="button" onclick="nextStep(2, 3)" class="jx-btn-gold" style="flex:1; justify-content:center;">Siguiente Paso <span aria-hidden="true">&rarr;</span></button>
             </div>
           </div>
 
           <!-- STEP 3 -->
           <div id="step-3" class="form-step" style="display:none;">
-            <h3 style="font-size:1.4rem; font-weight:800; color:#111; margin-bottom:10px;">Paso 3 de 3</h3>
-            <p style="color:#666; font-size:0.95rem; margin-bottom:24px;">Recibe tu oferta personalizada</p>
+            <h3 style="font-size:1.35rem; font-weight:800; margin-bottom:8px;">Paso 3 de 3</h3>
+            <p style="color:#334155; font-size:0.95rem; margin-bottom:24px;">Recibe tu oferta personalizada</p>
             
             <div style="margin-bottom:10px;">
               <input type="text" id="userNombre" placeholder="NOMBRE" style="width:100%; padding:14px; border:1px solid #ccc; border-radius:6px;" required>
             </div>
             <div style="display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px;">
-              <input type="tel" id="userTelefono" placeholder="TEL&Eacute;FONO (10 d&iacute;gitos)" pattern="[0-9]{10}" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '').substring(0, 10)" title="Debe contener exactamente 10 d&iacute;gitos." style="flex:1; min-width:140px; padding:14px; border:1px solid #ccc; border-radius:6px;" required>
-              <input type="email" id="userEmail" placeholder="EMAIL" style="flex:1; min-width:140px; padding:14px; border:1px solid #ccc; border-radius:6px;" required>
+              <input type="tel" id="userTelefono" placeholder="TEL&Eacute;FONO (10 d&iacute;gitos)" pattern="[0-9]{10}" maxlength="10" oninput="this.value = this.value.replace(/[^0-9]/g, '').substring(0, 10)" title="Debe contener exactamente 10 d&iacute;gitos." style="flex:1 1 200px; min-width:0; padding:14px;" required>
+              <input type="email" id="userEmail" placeholder="EMAIL" style="flex:1 1 200px; min-width:0; padding:14px;" required>
             </div>
 
             <div style="margin-bottom:16px;">
@@ -289,8 +280,8 @@
             </div>
 
             <div style="display:flex; gap:10px;">
-              <button type="button" onclick="nextStep(3, 2)" style="padding:16px; background:#ddd; color:#333; border:none; border-radius:6px; font-weight:600; cursor:pointer;">Atr&aacute;s</button>
-              <button type="submit" style="flex:1; padding:16px; background:#D4A373; color:white; border:none; border-radius:6px; font-size:1.1rem; font-weight:800; cursor:pointer;" onmouseover="this.style.background='#b08253'" onmouseout="this.style.background='#D4A373'">👉 Recibir mi oferta</button>
+              <button type="button" onclick="nextStep(3, 2)" style="padding:14px 22px; background:#EEF1F5; color:#071324; border:1px solid #D6DEE8; border-radius:999px; font-family:'Montserrat',sans-serif; font-weight:700; cursor:pointer;">Atr&aacute;s</button>
+              <button type="submit" class="jx-btn-gold" style="flex:1; justify-content:center;">Recibir mi oferta <span aria-hidden="true">&rarr;</span></button>
             </div>
           </div>
         </form>
@@ -302,107 +293,82 @@
   </section>
 
   <!-- ===================== FOOTER ===================== -->
-  <footer class="footer">
-    <div class="container">
-      <div id="footerGrid" class="footer-grid">
-
-        <!-- Col 1: Logo + redes -->
-        <div class="footer-col footer-about">
-          <a href="index.html" class="footer-logo-wrap" style="display:inline-block; margin-bottom: 20px;">
-            <img src="Logo.jpg" alt="JOALEX Asesor&iacute;a Integral" class="footer-logo-img"
-              style="height: 60px; width: auto; object-fit: contain; border-radius: 4px; filter: sepia(1) hue-rotate(-15deg) saturate(1.2) brightness(0.85) drop-shadow(0 0 6px rgba(188,139,93,0.4));">
-          </a>
-          <div class="footer-social">
-            <p class="footer-label">S&iacute;guenos en:</p>
-            <div class="footer-social-links">
-              <a href="https://www.facebook.com/josue.alegre.142" target="_blank" rel="noopener noreferrer"
-                class="social-btn facebook" title="Facebook">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
-                </svg>
-                Facebook
-              </a>
-              <a href="https://www.instagram.com/joalex_0498?igsh=MXZ6ZXh2Y3VhcGdrOA%3D%3D" target="_blank"
-                rel="noopener noreferrer" class="social-btn instagram" title="Instagram">
-                <svg viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
-                </svg>
-                Instagram
-              </a>
-            </div>
-          </div>
-        </div>
-
-        <!-- Col 2: Navegacion -->
-        <div class="footer-col footer-nav">
-          <h4 class="footer-title">Navegaci&oacute;n</h4>
-          <ul class="footer-links">
-            <li><a href="index.html"><span>&#8250;</span> Inicio</a></li>
-            <li><a href="mision-vision.html"><span>&#8250;</span> Nosotros</a></li>
-            <li><a href="index.html#nuevo"><span>&#8250;</span> Auto Nuevo</a></li>
-            <li><a href="seminuevo.html"><span>&#8250;</span> Auto Seminuevo</a></li>
-            <li><a href="deja-tu-auto.html"><span>&#8250;</span> Deja tu Auto</a></li>
-            <li><a href="servicios.html"><span>&#8250;</span> Servicios</a></li>
-            <li><a href="historias-que-inspiran.html"><span>&#8250;</span> Historias que Inspiran</a></li>
-            <li><a href="galeria-de-entregas.html"><span>&#8250;</span> Galer&iacute;a de Entregas</a></li>
-            <li><a href="contacto.html"><span>&#8250;</span> Contacto</a></li>
-          </ul>
-        </div>
-
-        <!-- Col 3: Contacto -->
-        <div class="footer-col footer-contact">
-          <h4 class="footer-title">Contacto</h4>
-          <ul class="footer-contact-list">
-            <li>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.557 4.116 1.532 5.845L.057 23.57a.75.75 0 0 0 .916.916l5.733-1.474A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.713 9.713 0 0 1-4.95-1.358l-.355-.212-3.682.946.965-3.568-.232-.368A9.717 9.717 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z" />
-              </svg>
-              <a href="https://wa.me/5215610901116?text=Hola%20Josue,%20quiero%20informes%20de%20un%20auto"
-                target="_blank" rel="noopener noreferrer">56 1090 1116</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="2" y="4" width="20" height="16" rx="2" />
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-              </svg>
-              <a href="mailto:asesoriaintegraljoalex@gmail.com">asesoriaintegraljoalex@gmail.com</a>
-            </li>
-            <li>
-              <svg viewBox="0 0 24 24" fill="currentColor">
-                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z" />
-              </svg>
-              <a href="https://share.google/NDEFLMH5rmBPbDOVB" target="_blank" rel="noopener noreferrer">Encinos 136, Miguel Hidalgo 4ta Secc, Tlalpan, CDMX</a>
-            </li>
-          </ul>
-        </div>
+  <!-- ===================== PRE-FOOTER CTA 2026 ===================== -->
+  <section class="jx-prefooter" aria-label="Contacto directo por WhatsApp">
+    <div class="container jx-prefooter-inner">
+      <div class="jx-prefooter-text">
+        <h2>&iquest;Listo para dar el siguiente paso?</h2>
+        <p>Cont&aacute;ctanos y recibe asesor&iacute;a personalizada.</p>
       </div>
-
-      <!-- Barra legal inferior -->
-      <div class="footer-legal-bar">
-        <div class="footer-legal-info">
-          <p>&copy; 2026 Joalex &mdash; Asesor&iacute;a Automotriz de Alto Nivel &middot; Josue Daniel Alegre. Todos los derechos reservados.</p>
-          <p>Precios y disponibilidad sujetos a cambio sin previo aviso. Sitio meramente informativo.</p>
-        </div>
-        <div class="footer-privacy-box">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
-            <path d="M12 2L3 7v5c0 5.25 3.75 10.15 9 11.35C17.25 22.15 21 17.25 21 12V7L12 2z" />
-            <polyline points="9 12 11 14 15 10" />
+      <div class="jx-prefooter-actions">
+        <a href="https://wa.me/5215610901116?text=Hola%20JOALEX,%20quiero%20recibir%20asesor%C3%ADa%20personalizada"
+          target="_blank" rel="noopener noreferrer" class="jx-btn-wa-gold">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
+            <path
+              d="M12 0C5.373 0 0 5.373 0 12c0 2.123.557 4.116 1.532 5.845L.057 23.57a.75.75 0 0 0 .916.916l5.733-1.474A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.713 9.713 0 0 1-4.95-1.358l-.355-.212-3.682.946.965-3.568-.232-.368A9.717 9.717 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z" />
           </svg>
-          <p>Los datos personales proporcionados son tratados de forma confidencial, exclusivamente para fines de contacto y asesor&iacute;a, conforme a la <strong>Ley Federal de Protecci&oacute;n de Datos Personales (LFPDPPP)</strong>.</p>
+          Escr&iacute;benos por WhatsApp
+        </a>
+        <button type="button" class="jx-scroll-top" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="19" x2="12" y2="5" />
+            <polyline points="5 12 12 5 19 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER 2026 ===================== -->
+  <footer class="jx-footer">
+    <div class="container">
+      <div class="jx-footer-inner">
+        <a href="index.html" class="jx-footer-logo" aria-label="JOALEX Inicio">
+          <img src="assets/img/logo-joalex.png?v=20261208b" alt="JOALEX Asesor&iacute;a Automotriz" loading="lazy" />
+        </a>
+
+        <a href="mailto:asesoriaintegral@joalex.com.mx" class="jx-footer-email">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" />
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+          </svg>
+          <span>asesoriaintegral@joalex.com.mx</span>
+        </a>
+
+        <div class="jx-footer-right">
+          <div class="jx-footer-socials">
+            <a href="https://www.facebook.com/people/Joalex-Asesor%C3%ADa-Financiamiento-Automotriz/61560781438427/"
+              target="_blank" rel="noopener noreferrer" class="jx-social-icon" aria-label="Facebook" title="Facebook">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/joalex_oficial/" target="_blank" rel="noopener noreferrer"
+              class="jx-social-icon" aria-label="Instagram" title="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+              </svg>
+            </a>
+            <!-- TODO: colocar enlace directo al canal de YouTube de JOALEX -->
+            <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"
+              class="jx-social-icon" aria-label="YouTube" title="YouTube">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+              </svg>
+            </a>
+          </div>
+          <p class="jx-footer-copy">JOALEX &copy; 2026. Todos los derechos reservados.</p>
         </div>
       </div>
     </div>
   </footer>
-
-  <!-- WhatsApp flotante -->
-  <a href="https://wa.me/5215610901116?text=Hola%20Josue,%20quiero%20informes%20de%20un%20auto" class="wa-float"
-    target="_blank" rel="noopener noreferrer" title="Chatear por WhatsApp">
-    <svg viewBox="0 0 24 24" fill="currentColor">
-      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z" />
-      <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.557 4.116 1.532 5.845L.057 23.57a.75.75 0 0 0 .916.916l5.733-1.474A11.953 11.953 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.75a9.713 9.713 0 0 1-4.95-1.358l-.355-.212-3.682.946.965-3.568-.232-.368A9.717 9.717 0 0 1 2.25 12C2.25 6.615 6.615 2.25 12 2.25S21.75 6.615 21.75 12 17.385 21.75 12 21.75z" />
-    </svg>
-  </a>
 
   <script>
     const menuToggle = document.getElementById('menuToggle');

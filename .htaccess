@@ -18,8 +18,10 @@
   ExpiresByType text/javascript "access plus 1 month"
   ExpiresByType application/javascript "access plus 1 month"
 
+  # PDF: sin caché para que los cambios sean inmediatos
+  ExpiresByType application/pdf "access plus 0 seconds"
+
   # Others
-  ExpiresByType application/pdf "access plus 1 month"
   ExpiresByType text/html "access plus 0 seconds"
 </IfModule>
 
@@ -46,4 +48,17 @@
   AddOutputFilterByType DEFLATE text/javascript
   AddOutputFilterByType DEFLATE text/plain
   AddOutputFilterByType DEFLATE text/xml
+</IfModule>
+
+# php -- BEGIN cPanel-generated handler, do not edit
+# Set the "ea-php84" package as the default "PHP" programming language.
+<IfModule mime_module>
+  AddHandler application/x-httpd-ea-php84___lsphp .php .php8 .phtml
+</IfModule>
+# php -- END cPanel-generated handler, do not edit
+
+# Bloquear acceso a catálogos PDF eliminados (sobrescribe caché de LiteSpeed)
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^catalogo-[0-9]+\.pdf$ - [F,L]
 </IfModule>
