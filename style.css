@@ -6726,10 +6726,25 @@ body {
 
 .jx-brand-pill img {
   max-height: 34px;
-  max-width: 100%;
+  max-width: min(100%, 78px);
   width: auto;
   height: auto;
   object-fit: contain;
+}
+
+.jx-brand-pill img[src*="kia"] {
+  max-height: 19px;
+  max-width: min(100%, 72px);
+}
+
+.jx-brand-pill img[src*="jeep"] {
+  max-height: 25px;
+  max-width: min(100%, 68px);
+}
+
+.jx-brand-pill img[src*="ford"] {
+  max-height: 26px;
+  max-width: min(100%, 72px);
 }
 
 /* ── BLOQUE COMPRA (Referencia Compra integrada en #nuevo) ── */
@@ -6847,6 +6862,16 @@ body {
   width: auto;
   height: auto;
   object-fit: contain;
+}
+
+.jx-brand-card-logo img[src*="kia"] {
+  max-height: 26px;
+  max-width: 98px;
+}
+
+.jx-brand-card-logo img[src*="jeep"] {
+  max-height: 34px;
+  max-width: 96px;
 }
 
 .jx-brand-card-name {
@@ -8180,12 +8205,12 @@ div[id] {
   font-weight: 700 !important;
 }
 
-/* Grid responsivo para Contacto (4 cols escritorio, 2 tablet, 1 móvil ancho completo) */
+/* Grid responsivo para Contacto (3 cols escritorio, 1 móvil ancho completo) */
 .jx-contact-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 20px;
-  max-width: 1200px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  max-width: 980px;
   margin: 0 auto;
 }
 
@@ -8219,6 +8244,7 @@ div[id] {
   justify-content: center;
   gap: 8px;
   margin-top: auto;
+  margin-bottom: 0 !important;
   text-decoration: none;
 }
 
